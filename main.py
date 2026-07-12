@@ -7,7 +7,7 @@ from pydantic import BaseModel
 
 app = FastAPI()
 
-AIPIPE_TOKEN = os.environ["eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6IjI0ZjIwMDQ1MDhAZHMuc3R1ZHkuaWl0bS5hYy5pbiIsImlhdCI6MTc4Mzg2NTY0MSwiaXNzIjoiaHR0cHM6Ly9haXBpcGUub3JnIiwiYXVkIjoiYWlwaXBlLWFwaSIsImV4cCI6MTc4NDQ3MDQ0MX0.nOCliySVFiJc-IeUvStBrzxjItrHEHfLt1g6zupySDY"]
+AIPIPE_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6IjI0ZjIwMDQ1MDhAZHMuc3R1ZHkuaWl0bS5hYy5pbiIsImlhdCI6MTc4Mzg2NTY0MSwiaXNzIjoiaHR0cHM6Ly9haXBpcGUub3JnIiwiYXVkIjoiYWlwaXBlLWFwaSIsImV4cCI6MTc4NDQ3MDQ0MX0.nOCliySVFiJc-IeUvStBrzxjItrHEHfLt1g6zupySDY"
 
 SYSTEM_PROMPT = """
 Extract invoice information.
